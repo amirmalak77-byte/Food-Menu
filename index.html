@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy Exam </title>
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/bootstrap.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div class="sidebar">
+      <div class="links" id="links">
+        <ul>
+          <li id="search-btn">Search</li>
+          <li id="categories-btn">Categories</li>
+          <li id="area-btn">Area</li>
+          <li id="ingredients-btn">Ingredients</li>
+          <li id="contact-btn">Contact Us</li>
+        </ul>
+      </div>
+
+      <div class="header">
+      <img class="logo" src="./imags/logo.png" alt="">
+        <span class="close-btn">
+          <i class="fa-solid fa-xmark d-none" id="close-btn"></i>
+          <i class="fa-solid fa-list-ul" id="show-btn"></i>
+        </span>
+        <div class="icons">
+          <i class="fa-solid fa-globe"></i>
+          <i class="fa-solid fa-square-share-nodes"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="container w-75" id="searchContainer"></div>
+
+    <div class="meals-list">
+      <div class="container">
+        <div class="row py-5 g-4" id="rowData">
+
+           <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53220')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/utqnjv1763598650.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>kabse</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53133')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/kgfh3q1763075438.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Asado</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53086')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/xd9aj21740432378.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Migas</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53065')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/g046bb1663960946.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Sushi</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53146')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/5sgsob1763196284.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Locro</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53060')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/tkxquw1628771028.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Burek</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52977')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/58oia61564916529.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Corba</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52978')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/mlchx21564916997.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Kumpir</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53216')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/76nffj1763593933.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Knafeh</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53026')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/n3xxd91598732796.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Tamiya</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53069')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/4pqimk1683207418.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Bistek</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53151')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/9bl20p1763248192.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Paella</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53139')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/849jd81763075251.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Fainá</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52948')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/1525876468.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Wontons</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52971')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/1bsv1q1560459826.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Kafteji</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53013')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/urzj1d1587670726.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Big Mac</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52844')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/wtsvxx1511296896.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Lasagne</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52929')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/txsupu1511815755.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Timbits</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52785')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/wuxrtu1483564410.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Dal fry</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53027')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/4er7mj1598733193.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Koshari</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52804')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/uuyrrx1487327597.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Poutine</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53153')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/nxnny61763250596.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Churros</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('52769')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/sxysrt1468240488.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Kapsalon</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53006')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/ctg8jd1585563097.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Moussaka</h3>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-3">
+            <div
+              onclick="getMealDetails('53028')"
+              class="meal position-relative overflow-hidden rounded-2 cursor-pointer"
+            >
+              <img
+                class="w-100"
+                src="https://www.themealdb.com/images/media/meals/kcv6hj1598733479.jpg"
+                alt=""
+                srcset=""
+              />
+              <div
+                class="meal-layer position-absolute d-flex align-items-center text-black p-2"
+              >
+                <h3>Shawarma</h3>
+              </div>
+            </div>
+          </div>
+
+
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
